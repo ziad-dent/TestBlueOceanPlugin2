@@ -34,6 +34,13 @@ pipeline {
     stage('Notify for new build') {
       steps {
         echo 'new build copleted'
+        input(message: 'confirm', ok: 'yes')
+      }
+    }
+
+    stage('Deploy2') {
+      steps {
+        echo 'deploy2 completed'
       }
     }
 
