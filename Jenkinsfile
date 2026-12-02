@@ -27,6 +27,13 @@ pipeline {
     stage('Deploy') {
       steps {
         echo 'deployment completed'
+        input(message: 'Are you sure?', ok: 'Yes, I am.')
+      }
+    }
+
+    stage('Notify for new build') {
+      steps {
+        echo 'new build copleted'
       }
     }
 
